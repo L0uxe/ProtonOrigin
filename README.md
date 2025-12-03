@@ -7,7 +7,7 @@
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/L0uxe/ProtonOrigin.git](https://github.com/L0uxe/ProtonOrigin.git)
+   git clone https://github.com/L0uxe/ProtonOrigin
    cd ProtonOrigin
    python Protonpgp.py
    Or
